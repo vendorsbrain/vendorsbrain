@@ -1,0 +1,6 @@
+{
+  "name": "VendorsBrain",
+  "description": "AI solutions & digital agency — automation, LLM chatbot integration, API engineering, web/app development, digital marketing, and SEO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

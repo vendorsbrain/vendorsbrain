@@ -1,0 +1,213 @@
+{
+  "entities": {
+    "Service": {
+      "title": "Service",
+      "description": "Agency service offering displayed in the navbar, bento grid, and dynamic detail page.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 2, "maxLength": 100, "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "tagline": { "type": "string", "maxLength": 200 },
+        "shortDescription": { "type": "string", "maxLength": 400 },
+        "fullDescription": { "type": "string", "maxLength": 8000 },
+        "category": { "type": "string", "enum": ["AI & Automation", "Engineering", "Growth & Marketing"] },
+        "icon": { "type": "string", "maxLength": 40 },
+        "deliverables": { "type": "array", "description": "Up to 12 concise deliverable items" },
+        "techStack": { "type": "array", "description": "Up to 12 technology names" },
+        "outcomes": { "type": "array", "description": "Up to 6 quantified outcome items" },
+        "timeline": { "type": "string", "maxLength": 80 },
+        "startingPrice": { "type": "string", "maxLength": 80 },
+        "order": { "type": "number" },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "shortDescription", "fullDescription", "category", "deliverables", "techStack", "order", "featured", "published", "createdAt", "updatedAt"]
+    },
+    "PortfolioItem": {
+      "title": "PortfolioItem",
+      "description": "Case study, image gallery item, or video showcase entry.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 2, "maxLength": 120, "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "client": { "type": "string", "maxLength": 120 },
+        "industry": { "type": "string", "maxLength": 80 },
+        "category": { "type": "string", "enum": ["AI Automation", "LLM Chatbots", "API Integration", "Web & App", "Digital Marketing", "SEO"] },
+        "mediaType": { "type": "string", "enum": ["image", "video"] },
+        "coverImage": { "type": "string", "maxLength": 1000 },
+        "videoUrl": { "type": "string", "maxLength": 1000 },
+        "videoDuration": { "type": "string", "maxLength": 20 },
+        "summary": { "type": "string", "maxLength": 600 },
+        "challenge": { "type": "string", "maxLength": 4000 },
+        "solution": { "type": "string", "maxLength": 4000 },
+        "outcome": { "type": "string", "maxLength": 4000 },
+        "timeline": { "type": "string", "maxLength": 80 },
+        "primaryMetric": { "type": "string", "maxLength": 120 },
+        "metrics": { "type": "array", "description": "Up to 6 metric objects with label and value" },
+        "gallery": { "type": "array", "description": "Up to 8 gallery image URLs" },
+        "tags": { "type": "array", "description": "Up to 8 tags" },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "order": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "client", "category", "mediaType", "coverImage", "summary", "primaryMetric", "featured", "published", "order", "createdAt", "updatedAt"]
+    },
+    "BlogPost": {
+      "title": "BlogPost",
+      "description": "Published or draft article authored in the admin rich text editor.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 2, "maxLength": 140, "pattern": "^[a-z0-9-]+$" },
+        "title": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "excerpt": { "type": "string", "maxLength": 500 },
+        "content": { "type": "string", "maxLength": 60000 },
+        "category": { "type": "string", "maxLength": 60 },
+        "coverImage": { "type": "string", "maxLength": 1000 },
+        "authorName": { "type": "string", "maxLength": 100 },
+        "authorRole": { "type": "string", "maxLength": 100 },
+        "readTime": { "type": "string", "maxLength": 40 },
+        "publishedDate": { "type": "string", "maxLength": 40 },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "excerpt", "content", "category", "authorName", "readTime", "published", "createdAt", "updatedAt"]
+    },
+    "Testimonial": {
+      "title": "Testimonial",
+      "description": "Client testimonial shown on the home and service pages.",
+      "type": "object",
+      "properties": {
+        "author": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "role": { "type": "string", "maxLength": 100 },
+        "company": { "type": "string", "maxLength": 100 },
+        "quote": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "outcomeMetric": { "type": "string", "maxLength": 140 },
+        "order": { "type": "number" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["author", "role", "company", "quote", "order", "published", "createdAt", "updatedAt"]
+    },
+    "Faq": {
+      "title": "Faq",
+      "description": "Frequently asked question displayed on Home, Services, and Contact.",
+      "type": "object",
+      "properties": {
+        "question": { "type": "string", "minLength": 5, "maxLength": 300 },
+        "answer": { "type": "string", "minLength": 5, "maxLength": 2000 },
+        "category": { "type": "string", "maxLength": 60 },
+        "order": { "type": "number" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["question", "answer", "category", "order", "published", "createdAt", "updatedAt"]
+    },
+    "Lead": {
+      "title": "Lead",
+      "description": "Contact enquiry submitted by prospective clients. Strictly admin-only read/update/delete due to PII.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "email": { "type": "string", "minLength": 5, "maxLength": 180, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 40 },
+        "company": { "type": "string", "maxLength": 140 },
+        "service": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "budget": { "type": "string", "maxLength": 80 },
+        "message": { "type": "string", "minLength": 5, "maxLength": 4000 },
+        "preferredSlot": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["New", "Contacted", "Closed"] },
+        "webhookForwarded": { "type": "boolean" },
+        "sourcePage": { "type": "string", "maxLength": 120 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "email", "service", "message", "status", "createdAt", "updatedAt"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Global editable agency content, branding, contact info, social URLs, and SEO metadata.",
+      "type": "object",
+      "properties": {
+        "brandName": { "type": "string", "maxLength": 80 },
+        "logoUrl": { "type": "string", "maxLength": 1000 },
+        "heroHeadline": { "type": "string", "maxLength": 160 },
+        "heroSubheadline": { "type": "string", "maxLength": 500 },
+        "heroCtaLabel": { "type": "string", "maxLength": 60 },
+        "heroStats": { "type": "array", "description": "4 KPI stat items" },
+        "trustedBy": { "type": "array", "description": "Up to 10 client brand names" },
+        "aboutHeadline": { "type": "string", "maxLength": 200 },
+        "aboutStory": { "type": "string", "maxLength": 4000 },
+        "finalCtaHeadline": { "type": "string", "maxLength": 200 },
+        "finalCtaSubheadline": { "type": "string", "maxLength": 400 },
+        "contactEmail": { "type": "string", "maxLength": 180 },
+        "contactPhone": { "type": "string", "maxLength": 60 },
+        "whatsappNumber": { "type": "string", "maxLength": 30 },
+        "whatsappPrefill": { "type": "string", "maxLength": 300 },
+        "address": { "type": "string", "maxLength": 240 },
+        "footerTagline": { "type": "string", "maxLength": 240 },
+        "socialLinks": { "type": "object" },
+        "seoTitle": { "type": "string", "maxLength": 160 },
+        "seoDescription": { "type": "string", "maxLength": 320 },
+        "ogImage": { "type": "string", "maxLength": 1000 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["brandName", "heroHeadline", "heroSubheadline", "contactEmail", "whatsappNumber", "seoTitle", "seoDescription", "updatedAt"]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted admin account record keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "maxLength": 180 },
+        "role": { "type": "string", "enum": ["admin"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/services/{serviceId}": {
+      "schema": { "$ref": "#/entities/Service" },
+      "description": "Editable agency service offerings."
+    },
+    "/portfolio/{itemId}": {
+      "schema": { "$ref": "#/entities/PortfolioItem" },
+      "description": "Case studies and media gallery items."
+    },
+    "/posts/{postId}": {
+      "schema": { "$ref": "#/entities/BlogPost" },
+      "description": "Blog articles authored in the admin CMS."
+    },
+    "/testimonials/{testimonialId}": {
+      "schema": { "$ref": "#/entities/Testimonial" },
+      "description": "Client testimonials."
+    },
+    "/faqs/{faqId}": {
+      "schema": { "$ref": "#/entities/Faq" },
+      "description": "Frequently asked questions."
+    },
+    "/leads/{leadId}": {
+      "schema": { "$ref": "#/entities/Lead" },
+      "description": "Contact form enquiries (PII — admin read/write only, public validated create)."
+    },
+    "/site_settings/{settingId}": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Global site configuration document stored at site_settings/global."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Admin authorization registry."
+    }
+  }
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VendorsBrain — Contact &amp; Consultation Booking (Light Mode)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f6f388358b211e13===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#07080F',
+        'on-background': '#EDEEF5',
+        'surface': '#0E1020',
+        'on-surface': '#EDEEF5',
+        'surface-elevated': '#161932',
+        'on-surface-elevated': '#EDEEF5',
+        'surface-muted': '#1A1B23',
+        'on-surface-muted': '#ABAAB5',
+        'primary': '#7C5CFF',
+        'on-primary': '#0F0036',
+        'primary-container': '#31009A',
+        'on-primary-container': '#E6DEFF',
+        'secondary': '#22D3EE',
+        'on-secondary': '#001F25',
+        'secondary-container': '#00363E',
+        'on-secondary-container': '#A2EEFF',
+        'cta-accent': '#B6FF3B',
+        'on-cta-accent': '#121F00',
+        'outline': '#2F3038',
+        'outline-variant': '#1A1B23',
+        'success': '#95DA03',
+        'on-success': '#121F00',
+        'error': '#FF5449',
+        'on-error': '#410002',
+        'light-background': '#F7F8FC',
+        'light-on-background': '#0E1020',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0E1020',
+        'light-surface-elevated': '#EEF0F8',
+        'light-on-surface-muted': '#4E5066',
+        'light-outline': '#D4D6E4',
+        'light-primary': '#5B3DF5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#ECE8FF',
+        'light-on-primary-container': '#280085',
+        'light-secondary': '#006B7D',
+        'light-cta-accent': '#B6FF3B',
+        'light-on-cta-accent': '#121F00',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"JetBrains Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .glass-card-light { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(16px); }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body min-h-screen pb-24 antialiased">
+
+  <header class="sticky top-0 z-50 border-b border-light-outline bg-light-surface/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 md:px-6 h-20 flex items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M7 9L18 28L29 9" stroke="url(#vb-grad-cbl)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="7" cy="9" r="2.5" fill="#5B3DF5"></circle><circle cx="29" cy="9" r="2.5" fill="#006B7D"></circle><circle cx="18" cy="28" r="3.5" fill="#95DA03"></circle>
+          <defs><linearGradient id="vb-grad-cbl" x1="7" y1="9" x2="29" y2="28" gradientUnits="userSpaceOnUse"><stop stop-color="#5B3DF5"></stop><stop offset="1" stop-color="#006B7D"></stop></linearGradient></defs>
+        </svg>
+        <span class="font-display text-title-lg tracking-tight text-light-on-surface"><span class="font-light">vendors</span><span class="font-bold text-light-secondary">brain</span></span>
+      </a>
+      <span class="hidden md:inline-flex items-center gap-2 font-label text-label-sm text-light-secondary uppercase">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span> Encrypted Enterprise Inquiry
+      </span>
+      <a href="#whatsapp" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-light-surface-elevated border border-light-outline text-light-on-surface font-label text-label-md hover:border-light-secondary">
+        <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">chat</span>
+        <span>WhatsApp Direct</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+    <!-- Left: Smart Inquiry Form -->
+    <section class="lg:col-span-7 glass-card-light border border-light-outline rounded-2xl p-8 shadow-sm flex flex-col gap-6">
+      <div class="flex flex-col gap-2">
+        <span class="font-label text-label-md text-light-secondary uppercase">Start a Conversation</span>
+        <h1 class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Book your free AI &amp; growth consultation.</h1>
+        <p class="font-body text-body-md text-light-on-surface-muted">Tell us about your goals. Our engineering and strategy leads respond within 24 hours.</p>
+      </div>
+
+      <form id="contact-form" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="flex flex-col gap-2">
+          <label for="f-name" class="font-label text-label-sm text-light-on-surface uppercase">Full Name</label>
+          <input id="f-name" type="text" required placeholder="Alex Morgan" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface placeholder-light-on-surface-muted font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="f-biz" class="font-label text-label-sm text-light-on-surface uppercase">Business / Enterprise</label>
+          <input id="f-biz" type="text" required placeholder="Kestrel Logistics" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface placeholder-light-on-surface-muted font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="f-email" class="font-label text-label-sm text-light-on-surface uppercase">Work Email</label>
+          <input id="f-email" type="email" required placeholder="alex@enterprise.com" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface placeholder-light-on-surface-muted font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="f-phone" class="font-label text-label-sm text-light-on-surface uppercase">Phone / WhatsApp</label>
+          <input id="f-phone" type="tel" placeholder="+1 (555) 234-8910" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface placeholder-light-on-surface-muted font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="f-service" class="font-label text-label-sm text-light-on-surface uppercase">Service Required</label>
+          <select id="f-service" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <option>AI Automation</option>
+            <option>LLM Chatbot Integration</option>
+            <option>API &amp; Workflow Integration</option>
+            <option>Custom Web &amp; App Development</option>
+            <option>Digital Marketing</option>
+            <option>Meta Ads</option>
+            <option>Google Ads</option>
+            <option>Graphic Design &amp; Branding</option>
+            <option>Video Production &amp; Editing</option>
+            <option>Influencer Marketing</option>
+            <option>E-commerce Management</option>
+            <option>Technical SEO &amp; AI Search</option>
+          </select>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label for="f-budget" class="font-label text-label-sm text-light-on-surface uppercase">Estimated Budget</label>
+          <select id="f-budget" class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <option>$5k – $15k</option>
+            <option>$15k – $50k</option>
+            <option>$50k – $150k+</option>
+            <option>Monthly Retainer</option>
+          </select>
+        </div>
+        <div class="md:col-span-2 flex flex-col gap-2">
+          <label for="f-msg" class="font-label text-label-sm text-light-on-surface uppercase">Project Details</label>
+          <textarea id="f-msg" rows="3" placeholder="Tell us about your current stack, goals, and target launch date..." class="px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface placeholder-light-on-surface-muted font-body text-body-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary"></textarea>
+        </div>
+        <div class="md:col-span-2 flex flex-wrap items-center justify-between gap-4 pt-2">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-light-cta-accent text-light-on-cta-accent font-label text-label-lg hover:bg-success transition-colors">
+            <span data-design-text-token="label-lg">Send Inquiry</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+          </button>
+          <span class="font-label text-label-sm text-light-on-surface-muted">Instant email + WhatsApp notification enabled</span>
+        </div>
+      </form>
+
+      <!-- Success State -->
+      <div id="form-success" hidden class="p-6 rounded-xl bg-light-surface-elevated border border-light-secondary flex items-center gap-4">
+        <span class="material-symbols-outlined text-light-secondary text-headline-lg" aria-hidden="true">check_circle</span>
+        <div>
+          <h2 class="font-title text-title-lg text-light-on-surface">We&#39;ll reply within 24 hrs.</h2>
+          <p class="font-body text-body-sm text-light-on-surface-muted">Your inquiry and selected calendar slot have been routed to our solutions team.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right: Booking Calendar + WhatsApp Card -->
+    <aside class="lg:col-span-5 flex flex-col gap-6">
+      <div class="glass-card-light border border-light-outline rounded-2xl p-8 shadow-sm flex flex-col gap-5">
+        <div class="flex items-center justify-between border-b border-light-outline pb-4">
+          <div>
+            <span class="font-label text-label-sm text-light-secondary uppercase">Discovery Call</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Pick a 20-min slot</h2>
+          </div>
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">calendar_month</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <button type="button" class="slot-btn px-4 py-3 rounded-xl bg-light-primary-container border border-light-primary text-light-on-primary-container font-label text-label-sm">Tue · 10:00 AM EST</button>
+          <button type="button" class="slot-btn px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface font-label text-label-sm hover:border-light-secondary">Tue · 2:30 PM EST</button>
+          <button type="button" class="slot-btn px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface font-label text-label-sm hover:border-light-secondary">Wed · 11:00 AM EST</button>
+          <button type="button" class="slot-btn px-4 py-3 rounded-xl bg-light-surface-elevated border border-light-outline text-light-on-surface font-label text-label-sm hover:border-light-secondary">Thu · 4:00 PM EST</button>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-muted">Includes technical architecture review and budget estimate.</p>
+      </div>
+
+      <div class="glass-card-light border border-light-outline rounded-2xl p-8 shadow-sm flex flex-col gap-4">
+        <span class="font-label text-label-sm text-light-primary uppercase">Instant Executive Line</span>
+        <h3 class="font-title text-title-lg text-light-on-surface">Prefer WhatsApp?</h3>
+        <p class="font-body text-body-sm text-light-on-surface-muted">Message our solutions architect directly for quick scoping or urgent campaign launches.</p>
+        <a href="#whatsapp" class="inline-flex items-center justify-center gap-2 py-3 px-6 rounded-full bg-light-surface-elevated border border-light-outline font-label text-label-lg text-light-on-surface hover:border-light-secondary">
+          <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">chat</span>
+          <span>Open WhatsApp Chat</span>
+        </a>
+      </div>
+    </aside>
+  </main>
+
+  <a href="#top" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-light-cta-accent text-light-on-cta-accent shadow-xl flex items-center justify-center hover:scale-105 transition-transform">
+    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">chat</span>
+  </a>
+
+  <script>
+    document.querySelectorAll('.slot-btn').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('.slot-btn').forEach(s => {
+        s.classList.remove('bg-light-primary-container', 'border-light-primary', 'text-light-on-primary-container');
+        s.classList.add('bg-light-surface-elevated', 'border-light-outline', 'text-light-on-surface');
+      });
+      b.classList.add('bg-light-primary-container', 'border-light-primary', 'text-light-on-primary-container');
+      b.classList.remove('bg-light-surface-elevated', 'border-light-outline', 'text-light-on-surface');
+    }));
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('form-success').removeAttribute('hidden');
+    });
+  </script>
+
+
+</body></html>
